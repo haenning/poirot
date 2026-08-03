@@ -82,7 +82,7 @@
     "test:bench": "tsx test/benchmark/run-load.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "proper-lockfile": "^4.1.2",
     "unique-names-generator": "^4.7.1"
   },
